@@ -1,0 +1,38 @@
+{
+  "name": "nestia-paginate",
+  "version": "1.0.0",
+  "description": "Powerful and lightweight pagination engine for NestJS & Nestia. Generates clean Swagger docs and provides seamless TypeORM integration with nested filtering support.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "prepare": "ts-patch install",
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["nestia", "typeorm", "paginate", "typia"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@nestia/core": "^11.0.1",
+    "typia": "^12.0.1"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^10.0.0 || ^11.0.0",
+    "typeorm": "^0.3.0",
+    "reflect-metadata": "^0.2.0"
+  },
+  "devDependencies": {
+    "@nestia/sdk": "^11.0.1",
+    "@nestjs/common": "^11.1.17",
+    "nestia": "^11.0.1",
+    "reflect-metadata": "^0.2.2",
+    "ts-node": "^10.9.2",
+    "ts-patch": "^3.3.0",
+    "typeorm": "^0.3.28",
+    "typescript": "^5.7.0"
+  }
+}
